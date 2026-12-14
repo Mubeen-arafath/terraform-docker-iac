@@ -1,0 +1,82 @@
+# Terraform Docker IaC - Execution Logs
+
+## 1. Terraform Version
+Command:
+```bash
+terraform version
+```
+Output:
+Terraform v1.17.3
+
+## 2. Docker Verification
+Command:
+```bash
+docker ps
+```
+Result:
+Docker service verified successfully. Existing Jenkins and DevOps containers were running.
+
+## 3. Terraform Formatting
+Command:
+```bash
+terraform fmt
+```
+Result:
+Terraform configuration formatted successfully.
+
+## 4. Terraform Initialization
+Command:
+```bash
+terraform init
+```
+Result:
+Terraform initialized and Docker provider installed successfully.
+
+## 5. Configuration Validation
+Command:
+```bash
+terraform validate
+```
+Result:
+Configuration validated successfully.
+
+## 6. Execution Plan
+Command:
+```bash
+terraform plan
+```
+Result:
+Terraform generated an execution plan to create the Docker image and container.
+
+## 7. Infrastructure Provisioning
+Command:
+```bash
+terraform apply
+```
+Result:
+Terraform successfully provisioned the Docker image and container.
+
+## 8. Terraform State Verification
+Commands:
+```bash
+terraform state list
+terraform state show docker_container.terraform_demo
+```
+Result:
+Terraform state successfully displayed the managed resources and container details.
+
+## 9. Infrastructure Destruction
+Command:
+```bash
+terraform destroy
+```
+Result:
+Terraform-managed resources were successfully destroyed.
+
+## 10. Final Verification
+Command:
+```bash
+docker ps -a
+```
+Result:
+Verified that the Terraform container was removed while existing application containers remained unaffected.
